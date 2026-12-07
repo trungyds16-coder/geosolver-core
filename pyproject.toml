@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geosolver-core"
+version = "3.3.0"
+description = "Exactness-aware, vertex-permutation-invariant 2D triangle classification micro-kernel"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Bao-Trung Nguyen", email = "trungyds16@gmail.com" },
+]
+keywords = ["geometry", "triangle-classification", "permutation-invariance", "rational-arithmetic"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/trungyds16-coder/geosolver-core"
+Repository = "https://github.com/trungyds16-coder/geosolver-core"
+
+[tool.setuptools.packages.find]
+include = ["geosolver_core*"]
